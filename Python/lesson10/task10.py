@@ -1,7 +1,7 @@
 
 class ksort:
     def __init__(self):
-        self.items = [None] * 799
+        self.items = [None] * 800
 
     def index(self, s: str) -> int:
         if not self.is_valid(s):
